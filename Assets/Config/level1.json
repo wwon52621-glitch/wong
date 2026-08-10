@@ -1,0 +1,11 @@
+{
+  "levelName": "Rooftop Run",
+  "width": 800,
+  "height": 450,
+  "playerStart": { "x": 100, "y": 300 },
+  "enemies": [
+    { "type": "drone", "x": 600, "y": 360 },
+    { "type": "walker", "x": 950, "y": 360 }
+  ],
+  "boss": { "type": "delivery_bot", "x": 1400, "y": 320 }
+}
